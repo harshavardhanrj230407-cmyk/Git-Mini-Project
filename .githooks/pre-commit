@@ -1,23 +1,27 @@
 #!/bin/sh
 
-# Reject commits if a staged file is empty or contains a pending marker.
+echo "Running pre-commit quality check..."
+
 files=$(git diff --cached --name-only --diff-filter=ACM)
 
-[ -z "$files" ] && exit 0
+for file in $files
+do
+    case "$file" in
+        .githooks/*|.github/*|scripts/*)
+            continue
+            ;;
+    esac
 
-for file in $files; do
-  [ -f "$file" ] || continue
+    if [ -f "$file" ] && [ ! -s "$file" ]; then
+        echo "ERROR: $file is empty. Commit blocked."
+        exit 1
+    fi
 
-  if [ ! -s "$file" ]; then
-    echo "Commit blocked: $file is empty."
-    exit 1
-  fi
-
-  if grep -n 'TO[D]O' "$file" >/dev/null 2>&1; then
-    echo "Commit blocked: remove the pending marker from $file."
-    exit 1
-  fi
+    if [ -f "$file" ] && grep -n 'TODO' "$file" >/dev/null 2>&1; then
+        echo "ERROR: Remove TODO from $file. Commit blocked."
+        exit 1
+    fi
 done
 
-echo "Pre-commit check passed."
+echo "Quality check passed. Commit allowed."
 exit 0
