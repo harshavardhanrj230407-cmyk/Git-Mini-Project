@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# Reject commits if a staged file is empty or contains a pending marker.
+files=$(git diff --cached --name-only --diff-filter=ACM)
+
+[ -z "$files" ] && exit 0
+
+for file in $files; do
+  [ -f "$file" ] || continue
+
+  if [ ! -s "$file" ]; then
+    echo "Commit blocked: $file is empty."
+    exit 1
+  fi
+
+  if grep -n 'TO[D]O' "$file" >/dev/null 2>&1; then
+    echo "Commit blocked: remove the pending marker from $file."
+    exit 1
+  fi
+done
+
+echo "Pre-commit check passed."
+exit 0
