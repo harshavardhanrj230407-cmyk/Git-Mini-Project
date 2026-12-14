@@ -1,35 +1,137 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Internships - SkillBridge</title>
+    <title>Internships - Student Skill and Internship Portal</title>
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .internship-container {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .internship-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .internship-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .internship-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #dce3ec;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+        }
+
+        .internship-card h3 {
+            color: #173b67;
+            margin-top: 0;
+        }
+
+        .internship-card p {
+            line-height: 1.6;
+        }
+
+        .apply-btn {
+            display: inline-block;
+            background: #173b67;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .apply-btn:hover {
+            background: #24558c;
+        }
+
+        .back-home {
+            text-align: center;
+            margin: 30px;
+        }
+
+        .back-home a {
+            color: #173b67;
+            font-weight: bold;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
         <h1>Internship Opportunities</h1>
+        <p>Discover opportunities and start building your career.</p>
         <a href="index.html">Home</a>
     </header>
-    <main>
-        <h2>Available Internships</h2>
-        <section>
-            <h3>Web Development Intern</h3>
-            <p>Company: ABC Technologies</p>
-            <p>Eligibility: Basic HTML, CSS and JavaScript</p>
-        </section>
-        <section>
-            <h3>Python Developer Intern</h3>
-            <p>Company: CodeWorks</p>
-            <p>Eligibility: Basic Python programming</p>
-        </section>
-        <section>
-            <h3>Data Analyst Intern</h3>
-            <p>Company: DataVision</p>
-            <p>Eligibility: Basic SQL and Excel</p>
-        </section>
+
+    <main class="internship-container">
+
+        <div class="internship-heading">
+            <h2>Available Internships</h2>
+            <p>Explore internships and develop your professional skills.</p>
+        </div>
+
+        <div class="internship-grid">
+
+            <!-- Internship 1 -->
+            <section class="internship-card">
+                <h3>Web Development Intern</h3>
+                <p><strong>Company:</strong> ABC Technologies</p>
+                <p><strong>Required Skills:</strong>
+                    HTML, CSS, JavaScript
+                </p>
+                <p><strong>Eligibility:</strong>
+                    Students with basic web development knowledge.
+                </p>
+                <a href="#" class="apply-btn">Apply Now</a>
+            </section>
+
+            <!-- Internship 2 -->
+            <section class="internship-card">
+                <h3>Python Developer Intern</h3>
+                <p><strong>Company:</strong> CodeWorks</p>
+                <p><strong>Required Skills:</strong>
+                    Python, Programming Basics
+                </p>
+                <p><strong>Eligibility:</strong>
+                    Students with basic Python programming knowledge.
+                </p>
+                <a href="#" class="apply-btn">Apply Now</a>
+            </section>
+
+            <!-- Internship 3 -->
+            <section class="internship-card">
+                <h3>Data Analyst Intern</h3>
+                <p><strong>Company:</strong> DataVision</p>
+                <p><strong>Required Skills:</strong>
+                    SQL, Excel, Data Analysis Basics
+                </p>
+                <p><strong>Eligibility:</strong>
+                    Students with basic SQL and spreadsheet knowledge.
+                </p>
+                <a href="#" class="apply-btn">Apply Now</a>
+            </section>
+
+        </div>
+
+        <div class="back-home">
+            <a href="index.html">← Back to Home</a>
+        </div>
+
     </main>
+
 </body>
 </html>
-```
