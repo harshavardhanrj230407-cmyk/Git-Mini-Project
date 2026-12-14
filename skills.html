@@ -1,26 +1,114 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Explore Skills - SkillBridge</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skills | Student Skill Internship Portal</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #1b2430;
+      --muted: #5a6677;
+      --line: #d9e0ea;
+      --accent: #1f5fbf;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    header, main, footer {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header { padding-top: 40px; padding-bottom: 8px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    .intro { color: var(--muted); margin: 0 0 24px; max-width: 60ch; }
+    .skills {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      padding-bottom: 24px;
+    }
+    .skill {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 18px 20px;
+    }
+    .skill h2 { font-size: 1.15rem; margin: 0 0 6px; }
+    .skill p { margin: 0 0 10px; color: var(--muted); }
+    .skill ul { margin: 0; padding-left: 18px; }
+    .back {
+      display: inline-block;
+      margin: 8px 0 40px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .back:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    footer { color: var(--muted); font-size: .9rem; padding-bottom: 32px; }
+  </style>
 </head>
 <body>
-    <header>
-        <h1>Explore Skills</h1>
-        <a href="index.html">Home</a>
-    </header>
-    <main>
-        <h2>Skills to Build Your Career</h2>
+  <header>
+    <h1>Student Skills</h1>
+    <p class="intro">The skills internship providers look for, grouped by category. Use this page to see where you are strong and what to build next.</p>
+  </header>
+
+  <main>
+    <section class="skills" aria-label="Skill categories">
+      <article class="skill">
+        <h2>Programming</h2>
+        <p>Writing clear, working code and solving problems with logic.</p>
         <ul>
-            <li>Programming - Python, Java, C</li>
-            <li>Web Development - HTML, CSS, JavaScript</li>
-            <li>Database Management - SQL, MySQL</li>
-            <li>Communication Skills</li>
+          <li>Python, Java, C++</li>
+          <li>Data structures and algorithms</li>
+          <li>Debugging and version control</li>
         </ul>
-    </main>
+      </article>
+
+      <article class="skill">
+        <h2>Web Development</h2>
+        <p>Building pages and apps that run in the browser.</p>
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Responsive design</li>
+          <li>Frameworks such as React</li>
+        </ul>
+      </article>
+
+      <article class="skill">
+        <h2>Databases</h2>
+        <p>Storing, organising and retrieving data reliably.</p>
+        <ul>
+          <li>SQL queries and joins</li>
+          <li>Schema design</li>
+          <li>MySQL, PostgreSQL, MongoDB</li>
+        </ul>
+      </article>
+
+      <article class="skill">
+        <h2>Communication</h2>
+        <p>Explaining ideas and working well with a team.</p>
+        <ul>
+          <li>Written and spoken English</li>
+          <li>Presenting project work</li>
+          <li>Teamwork and time management</li>
+        </ul>
+      </article>
+    </section>
+
+    <a class="back" href="index.html">Back to home</a>
+  </main>
+
+  <footer>
+    <p>Student Skill Internship Portal</p>
+  </footer>
 </body>
 </html>
-```
