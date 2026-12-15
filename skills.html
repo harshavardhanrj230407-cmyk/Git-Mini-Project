@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,19 +7,58 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Explore Skills</h1>
-        <a href="index.html">Home</a>
+    <header class="header">
+        <div class="logo">SkillBridge</div>
+        <p>Student Skill & Internship Portal</p>
     </header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="skills.html" class="active" aria-current="page">Explore Skills</a>
+        <a href="internships.html">Internships</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
     <main>
-        <h2>Skills to Build Your Career</h2>
-        <ul>
-            <li>Programming - Python, Java, C</li>
-            <li>Web Development - HTML, CSS, JavaScript</li>
-            <li>Database Management - SQL, MySQL</li>
-            <li>Communication Skills</li>
-        </ul>
+        <section class="page-intro">
+            <span class="tag">LEARN AND GROW</span>
+            <h1>Skills to Build Your Career</h1>
+            <p>Explore the technical and professional skills that can help you prepare for your next opportunity.</p>
+        </section>
+        <section class="section">
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">⌨️</div>
+                    <h2>Programming</h2>
+                    <p>Build a strong foundation in problem-solving and software development.</p>
+                    <p class="skill-list">Python · Java · C</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🌐</div>
+                    <h2>Web Development</h2>
+                    <p>Learn how to create and style interactive websites.</p>
+                    <p class="skill-list">HTML · CSS · JavaScript</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">📊</div>
+                    <h2>Database Management</h2>
+                    <p>Understand how to organize, query, and work with application data.</p>
+                    <p class="skill-list">SQL · MySQL</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">💬</div>
+                    <h2>Communication</h2>
+                    <p>Strengthen collaboration, presentation, and workplace communication.</p>
+                </article>
+            </div>
+        </section>
+        <section class="callout">
+            <h2>Ready to put your skills into practice?</h2>
+            <p>Explore opportunities to gain hands-on experience.</p>
+            <a href="internships.html" class="btn primary">View Internships</a>
+        </section>
     </main>
+    <footer>
+        <p>© 2026 SkillBridge | Student Skill & Internship Portal</p>
+        <p>Developed by Team Project</p>
+    </footer>
 </body>
 </html>
-```

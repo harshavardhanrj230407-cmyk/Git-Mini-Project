@@ -10,6 +10,7 @@ body {
     background: #f5f7fc;
     color: #26344a;
     line-height: 1.6;
+    min-height: 100vh;
 }
 
 /* Header */
@@ -47,6 +48,36 @@ body {
 .navbar a:hover,
 .navbar a.active {
     color: #1769aa;
+}
+
+.navbar a:focus-visible,
+.btn:focus-visible,
+.card a:focus-visible {
+    outline: 3px solid #f0a202;
+    outline-offset: 3px;
+}
+
+main {
+    min-height: 55vh;
+}
+
+.page-intro {
+    background: linear-gradient(120deg, #e6f0ff, #f5f7fc);
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.page-intro h1 {
+    color: #142f55;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.page-intro p {
+    color: #617087;
+    max-width: 650px;
+    margin: 0 auto;
 }
 
 /* Hero section */
@@ -147,9 +178,67 @@ body {
     margin-bottom: 12px;
 }
 
+.card h2 {
+    color: #173b67;
+    font-size: 20px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
 .card p {
     color: #718096;
     margin-bottom: 18px;
+}
+
+.card .skill-list,
+.card .opportunity-company {
+    color: #1769aa;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.profile-section {
+    padding-top: 40px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0000000c;
+    margin: 0 auto;
+    max-width: 650px;
+    padding: 32px;
+    text-align: left;
+}
+
+.profile-card h2 {
+    color: #142f55;
+    font-size: 28px;
+}
+
+.profile-card h3 {
+    color: #173b67;
+    margin: 22px 0 8px;
+}
+
+.profile-card hr {
+    border: 0;
+    border-top: 1px solid #e6ebf2;
+    margin: 22px 0;
+}
+
+.profile-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.profile-skills li {
+    background: #e6f0ff;
+    border-radius: 20px;
+    color: #1769aa;
+    padding: 5px 12px;
 }
 
 .card a {
@@ -185,11 +274,19 @@ footer {
         font-size: 34px;
     }
 
+    .page-intro h1 {
+        font-size: 32px;
+    }
+
     .navbar {
         gap: 16px;
     }
 
     .card {
         width: 100%;
+    }
+
+    .profile-card {
+        padding: 24px;
     }
 }

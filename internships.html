@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,28 +7,53 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Internship Opportunities</h1>
-        <a href="index.html">Home</a>
+    <header class="header">
+        <div class="logo">SkillBridge</div>
+        <p>Student Skill & Internship Portal</p>
     </header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Explore Skills</a>
+        <a href="internships.html" class="active" aria-current="page">Internships</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
     <main>
-        <h2>Available Internships</h2>
-        <section>
-            <h3>Web Development Intern</h3>
-            <p>Company: ABC Technologies</p>
-            <p>Eligibility: Basic HTML, CSS and JavaScript</p>
+        <section class="page-intro">
+            <span class="tag">GAIN EXPERIENCE</span>
+            <h1>Internship Opportunities</h1>
+            <p>Explore sample roles and the skills you may need to get started.</p>
         </section>
-        <section>
-            <h3>Python Developer Intern</h3>
-            <p>Company: CodeWorks</p>
-            <p>Eligibility: Basic Python programming</p>
+        <section class="section">
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">💻</div>
+                    <h2>Web Development Intern</h2>
+                    <p class="opportunity-company">ABC Technologies</p>
+                    <p>Eligibility: Basic HTML, CSS, and JavaScript.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🐍</div>
+                    <h2>Python Developer Intern</h2>
+                    <p class="opportunity-company">CodeWorks</p>
+                    <p>Eligibility: Basic Python programming.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">📈</div>
+                    <h2>Data Analyst Intern</h2>
+                    <p class="opportunity-company">DataVision</p>
+                    <p>Eligibility: Basic SQL and Excel.</p>
+                </article>
+            </div>
         </section>
-        <section>
-            <h3>Data Analyst Intern</h3>
-            <p>Company: DataVision</p>
-            <p>Eligibility: Basic SQL and Excel</p>
+        <section class="callout">
+            <h2>Build your foundation first</h2>
+            <p>Explore skills that can help you prepare for an internship.</p>
+            <a href="skills.html" class="btn primary">Explore Skills</a>
         </section>
     </main>
+    <footer>
+        <p>© 2026 SkillBridge | Student Skill & Internship Portal</p>
+        <p>Developed by Team Project</p>
+    </footer>
 </body>
 </html>
-```
